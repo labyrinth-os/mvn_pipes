@@ -12,5 +12,5 @@ steps:
       publishJUnitResults: false
       goals: 'clean package'
 
-  - publish: '$(System.DefaultWorkingDirectory)/target'
+  - publish: '$(System.DefaultWorkingDirectory)/target/*.jar'
     artifact: 'App-Demo'
